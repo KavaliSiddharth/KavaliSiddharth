@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hey, I'm Siddharth! 👋
 
-<!--
-**KavaliSiddharth/KavaliSiddharth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student
 
-Here are some ideas to get you started:
+💻 Currently learning Python and C Programming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Interested in Software Development, AI and Technology.
+
+🌱 Improving my programming skills by building projects.
+
+## 🛠️ Languages and Tools
+
+- Python
+- C
+- Git and GitHub
+- VS Code
+
+## 📌 My Goals
+
+- Build real-world projects.
+- Improve problem-solving skills.
+- Learn Web Development.
+- Explore Artificial Intelligence.
+
+## 📂 My Projects
+
+Coming soon! Working on my first projects.
+
+## 📫 Connect With Me
+
+- GitHub: You're already here!
+
+---
+
+⭐ Thanks for visiting my profile!
